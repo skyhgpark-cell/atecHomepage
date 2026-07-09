@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="에이텍(ATEC) - 금융자동화기기 및 ATM 제조, IT·금융 융합 솔루션을 선도하는 코스닥 상장기업">
+  <title>ATEC | 에이텍 - Financial Automation Solutions</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <a href="#" class="nav__logo">
+        <img src="images/logo.png" alt="ATEC 에이텍" class="nav__logo-img">
+      </a>
+      <ul class="nav__menu" id="nav-menu">
+        <li><a href="#home" class="nav__link active">홈</a></li>
+        <li><a href="#about" class="nav__link">회사소개</a></li>
+        <li><a href="#services" class="nav__link">사업분야</a></li>
+        <li><a href="#technology" class="nav__link">기술력</a></li>
+        <li><a href="#news" class="nav__link">소식</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta">문의하기</a></li>
+      </ul>
+      <button class="nav__toggle" id="nav-toggle" aria-label="메뉴 열기">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+      <div class="hero__bg">
+        <div class="hero__image" role="img" aria-label="에이텍 기업 이미지"></div>
+        <div class="hero__aurora" aria-hidden="true">
+          <div class="hero__aurora-blob hero__aurora-blob--1"></div>
+          <div class="hero__aurora-blob hero__aurora-blob--2"></div>
+          <div class="hero__aurora-blob hero__aurora-blob--3"></div>
+          <div class="hero__aurora-blob hero__aurora-blob--4"></div>
+        </div>
+        <canvas class="hero__particles" id="hero-particles" aria-hidden="true"></canvas>
+        <div class="hero__grid"></div>
+        <div class="hero__overlay"></div>
+      </div>
+      <div class="hero__content container">
+        <div class="hero__badge">Financial Automation Leader</div>
+        <h1 class="hero__title">
+          <span class="hero__title-line">금융과 IT가 만나는</span>
+          <span class="hero__title-line hero__title-line--accent">금융자동화 솔루션</span>
+        </h1>
+        <p class="hero__description">
+          에이텍은 ATM 제조와 금융자동화 기술, AI·데이터 분석으로<br>
+          금융 서비스의 미래를 선도합니다.
+        </p>
+        <div class="hero__actions">
+          <a href="#services" class="btn btn--primary">사업분야 보기</a>
+          <a href="#contact" class="btn btn--outline">상담 문의</a>
+        </div>
+        <div class="hero__stats">
+          <div class="hero__stat">
+            <span class="hero__stat-number" data-target="30">0</span>
+            <span class="hero__stat-suffix">+</span>
+            <span class="hero__stat-label">년 업력</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-number" data-target="2001" data-static="true">2001</span>
+            <span class="hero__stat-suffix"></span>
+            <span class="hero__stat-label">코스닥 상장</span>
+          </div>
+          <div class="hero__stat">
+            <span class="hero__stat-number" data-target="5">0</span>
+            <span class="hero__stat-suffix"></span>
+            <span class="hero__stat-label">종속회사</span>
+          </div>
+        </div>
+      </div>
+      <div class="hero__scroll">
+        <span>Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section__grid">
+          <div class="about__content">
+            <span class="section__tag">About ATEC</span>
+            <h2 class="section__title">혁신으로<br>가치를 창출합니다</h2>
+            <p class="about__text">
+              (주)에이텍은 1993년 LCD 디스플레이 응용제품 제조·판매를 목적으로 설립되었으며,
+              2001년 코스닥시장에 상장하였습니다. 현재 금융자동화사업부문과 기타부문으로
+              사업을 영위하고 있으며, 5개의 비상장 종속회사를 보유하고 있습니다.
+            </p>
+            <ul class="about__features">
+              <li>
+                <div class="about__feature-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 8h.01M10 8h8M6 12h.01M10 12h8M6 16h.01M10 16h4"/></svg>
+                </div>
+                <div>
+                  <strong>금융자동화</strong>
+                  <span>ATM 제조 및 금융기기 솔루션</span>
+                </div>
+              </li>
+              <li>
+                <div class="about__feature-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                </div>
+                <div>
+                  <strong>IT·금융 융합</strong>
+                  <span>데이터 분석 및 AI 맞춤형 서비스</span>
+                </div>
+              </li>
+              <li>
+                <div class="about__feature-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                </div>
+                <div>
+                  <strong>독자 기술</strong>
+                  <span>지폐환류식 입출금 모듈 기술 확보</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="about__visual">
+            <div class="about__visual-glow"></div>
+            <div class="about__card about__card--main">
+              <div class="about__card-top">
+                <div class="about__card-header">
+                  <span class="about__card-dot"></span>
+                  <span class="about__card-dot"></span>
+                  <span class="about__card-dot"></span>
+                </div>
+                <span class="about__card-title">Performance Dashboard</span>
+              </div>
+              <div class="about__card-body">
+                <div class="about__metric" data-value="95">
+                  <div class="about__metric-head">
+                    <span class="about__metric-icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 8h.01M10 8h8M6 12h.01M10 12h8"/></svg>
+                    </span>
+                    <span class="about__metric-label">ATM 가동률</span>
+                    <span class="about__metric-value">0%</span>
+                  </div>
+                  <div class="about__metric-bar">
+                    <div class="about__metric-fill" data-width="95"></div>
+                  </div>
+                </div>
+                <div class="about__metric" data-value="98">
+                  <div class="about__metric-head">
+                    <span class="about__metric-icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </span>
+                    <span class="about__metric-label">기술 신뢰도</span>
+                    <span class="about__metric-value">0%</span>
+                  </div>
+                  <div class="about__metric-bar">
+                    <div class="about__metric-fill" data-width="98"></div>
+                  </div>
+                </div>
+                <div class="about__metric" data-value="92">
+                  <div class="about__metric-head">
+                    <span class="about__metric-icon">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+                    </span>
+                    <span class="about__metric-label">고객 만족</span>
+                    <span class="about__metric-value">0%</span>
+                  </div>
+                  <div class="about__metric-bar">
+                    <div class="about__metric-fill" data-width="92"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="about__card about__card--float">
+              <span class="about__float-icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              </span>
+              <div>
+                <strong>코스닥 상장기업</strong>
+                <small>2001년 상장</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services section section--dark" id="services">
+      <div class="container">
+        <div class="section__header section__header--center">
+          <span class="section__tag">Our Services</span>
+          <h2 class="section__title">사업분야</h2>
+          <p class="section__subtitle">금융자동화 산업의 핵심 기술과 서비스를 제공합니다</p>
+        </div>
+        <div class="services__grid">
+          <article class="service-card">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 8h.01M10 8h8M6 12h.01M10 12h8"/></svg>
+            </div>
+            <h3 class="service-card__title">ATM 제조</h3>
+            <p class="service-card__desc">자동화기기(ATM) 설계·제조 및 금융자동화사업부문 핵심 사업</p>
+            <a href="#contact" class="service-card__link">자세히 보기 →</a>
+          </article>
+          <article class="service-card">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+            </div>
+            <h3 class="service-card__title">입출금 모듈</h3>
+            <p class="service-card__desc">지폐환류식 입출금 모듈의 독자적 기술로 안정적인 현금 처리</p>
+            <a href="#contact" class="service-card__link">자세히 보기 →</a>
+          </article>
+          <article class="service-card">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></svg>
+            </div>
+            <h3 class="service-card__title">AI·데이터 분석</h3>
+            <p class="service-card__desc">최신 IT 기술과 금융 서비스 융합, 맞춤형 데이터 분석 서비스</p>
+            <a href="#contact" class="service-card__link">자세히 보기 →</a>
+          </article>
+          <article class="service-card">
+            <div class="service-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 class="service-card__title">종속회사 네트워크</h3>
+            <p class="service-card__desc">5개 비상장 종속회사를 통한 금융자동화 및 기타 사업 확장</p>
+            <a href="#contact" class="service-card__link">자세히 보기 →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section class="technology section" id="technology">
+      <div class="container">
+        <div class="technology__layout">
+          <div class="technology__content">
+            <span class="section__tag">Technology</span>
+            <h2 class="section__title">검증된 기술력</h2>
+            <p class="technology__text">
+              금융자동화기기 산업에서 독자적 기술을 바탕으로
+              IT와 금융 서비스를 융합한 혁신 솔루션을 제공합니다.
+            </p>
+            <div class="technology__list">
+              <div class="technology__item">
+                <span class="technology__number">01</span>
+                <div>
+                  <h4>지폐환류식 입출금 모듈</h4>
+                  <p>독자 개발 기술로 안정적이고 정밀한 현금 처리</p>
+                </div>
+              </div>
+              <div class="technology__item">
+                <span class="technology__number">02</span>
+                <div>
+                  <h4>AI·데이터 분석</h4>
+                  <p>금융 서비스 맞춤형 데이터 분석 및 AI 기술 활용</p>
+                </div>
+              </div>
+              <div class="technology__item">
+                <span class="technology__number">03</span>
+                <div>
+                  <h4>금융 IT 융합</h4>
+                  <p>최신 IT 기술과 금융자동화의 seamless 통합</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="technology__visual">
+            <div class="tech-orbit">
+              <div class="tech-orbit__center">
+                <span>ATEC</span>
+                <small>FinTech Core</small>
+              </div>
+              <div class="tech-orbit__ring tech-orbit__ring--1">
+                <div class="tech-orbit__node">ATM</div>
+                <div class="tech-orbit__node">모듈</div>
+                <div class="tech-orbit__node">AI</div>
+              </div>
+              <div class="tech-orbit__ring tech-orbit__ring--2">
+                <div class="tech-orbit__node tech-orbit__node--sm">금융</div>
+                <div class="tech-orbit__node tech-orbit__node--sm">데이터</div>
+                <div class="tech-orbit__node tech-orbit__node--sm">IT</div>
+                <div class="tech-orbit__node tech-orbit__node--sm">서비스</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- News Section -->
+    <section class="news section section--gray" id="news">
+      <div class="container">
+        <div class="section__header">
+          <span class="section__tag">News &amp; Insights</span>
+          <h2 class="section__title">소식</h2>
+        </div>
+        <div class="news__grid">
+          <article class="news-card news-card--featured">
+            <div class="news-card__image">
+              <div class="news-card__placeholder news-card__placeholder--1"></div>
+              <span class="news-card__category">보도자료</span>
+            </div>
+            <div class="news-card__body">
+              <time datetime="2026-07-03">2026.07.03</time>
+              <h3>에이텍, 2026 상반기 신규 스마트 ATM 라인업 공개</h3>
+              <p>AI 모니터링과 지폐환류식 입출금 모듈이 탑재된 차세대 ATM을 공개하며, 국내 주요 금융기관 시범 도입을 시작했습니다.</p>
+            </div>
+          </article>
+          <article class="news-card">
+            <div class="news-card__body">
+              <time datetime="2026-06-12">2026.06.12</time>
+              <h3>AI 기반 현금·설비 관리 솔루션 파일럿 운영</h3>
+              <p>데이터 분석 기술로 ATM 현금 보충 시점과 고장 징후를 예측하는 맞춤형 서비스 시범 운영에 돌입했습니다.</p>
+            </div>
+          </article>
+          <article class="news-card">
+            <div class="news-card__body">
+              <time datetime="2026-05-20">2026.05.20</time>
+              <h3>지역 은행권 ATM 통합 유지보수 계약 체결</h3>
+              <p>금융자동화사업부문을 통해 중소 금융기관 대상 원격 진단·현장 정비 통합 서비스 계약을 확대했습니다.</p>
+            </div>
+          </article>
+          <article class="news-card">
+            <div class="news-card__body">
+              <time datetime="2026-04-08">2026.04.08</time>
+              <h3>코스닥 상장 25주년 기념 기술 세미나 개최</h3>
+              <p>2001년 상장 이후 축적한 금융자동화 기술력을 공유하고, IT·금융 융합 로드맵을 대내외에 발표했습니다.</p>
+            </div>
+          </article>
+          <article class="news-card">
+            <div class="news-card__body">
+              <time datetime="2026-03-14">2026.03.14</time>
+              <h3>지폐환류식 입출금 모듈 핵심 특허 갱신 완료</h3>
+              <p>독자 보유 기술의 특허를 갱신하며, 안정적인 현금 처리 성능과 내구성을 국내외 시장에 강조했습니다.</p>
+            </div>
+          </article>
+          <article class="news-card">
+            <div class="news-card__body">
+              <time datetime="2026-02-18">2026.02.18</time>
+              <h3>종속회사 협력 금융 키오스크 사업 본격화</h3>
+              <p>5개 비상장 종속회사와 공동으로 무인 창구·키오스크 통합 솔루션 사업을 올해 상반기부터 확대합니다.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="contact__layout">
+          <div class="contact__info">
+            <span class="section__tag">Contact Us</span>
+            <h2 class="section__title">함께 성장할<br>파트너를 찾습니다</h2>
+            <p class="contact__text">ATM 도입, 기술 상담, 파트너십 문의를 환영합니다.</p>
+            <ul class="contact__details">
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <div>
+                  <strong>주소</strong>
+                  <span>경기도 성남시 분당구 판교로 123, ATEC타워 8층</span>
+                </div>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <div>
+                  <strong>전화</strong>
+                  <span>031-123-4567</span>
+                </div>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <div>
+                  <strong>이메일</strong>
+                  <span>contact@atec.co.kr</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <form class="contact__form" id="contact-form">
+            <div class="form__group">
+              <label for="name">이름 / 회사명</label>
+              <input type="text" id="name" name="name" required placeholder="홍길동 / (주)OO기업">
+            </div>
+            <div class="form__row">
+              <div class="form__group">
+                <label for="email">이메일</label>
+                <input type="email" id="email" name="email" required placeholder="email@company.com">
+              </div>
+              <div class="form__group">
+                <label for="phone">연락처</label>
+                <input type="tel" id="phone" name="phone" placeholder="010-0000-0000">
+              </div>
+            </div>
+            <div class="form__group">
+              <label for="subject">문의 유형</label>
+              <select id="subject" name="subject">
+                <option value="solution">ATM / 솔루션 도입 문의</option>
+                <option value="demo">제품 시연 요청</option>
+                <option value="partnership">파트너십 제안</option>
+                <option value="etc">기타 문의</option>
+              </select>
+            </div>
+            <div class="form__group">
+              <label for="message">문의 내용</label>
+              <textarea id="message" name="message" rows="5" required placeholder="문의 내용을 입력해 주세요."></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">문의 보내기</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#" class="nav__logo">
+            <img src="images/logo.png" alt="ATEC 에이텍" class="nav__logo-img">
+          </a>
+          <p>금융자동화의 미래를 선도하는<br>(주)에이텍</p>
+        </div>
+        <div class="footer__links">
+          <div>
+            <h4>회사</h4>
+            <ul>
+              <li><a href="#about">회사소개</a></li>
+              <li><a href="#news">소식</a></li>
+              <li><a href="#contact">채용</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>사업</h4>
+            <ul>
+              <li><a href="#services">ATM 제조</a></li>
+              <li><a href="#services">입출금 모듈</a></li>
+              <li><a href="#services">AI·데이터 분석</a></li>
+            </ul>
+          </div>
+          <div>
+            <h4>고객지원</h4>
+            <ul>
+              <li><a href="#contact">문의하기</a></li>
+              <li><a href="#">기술지원</a></li>
+              <li><a href="#">FAQ</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2026 ATEC Co., Ltd. All rights reserved.</p>
+        <div class="footer__legal">
+          <a href="#">개인정보처리방침</a>
+          <a href="#">이용약관</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
